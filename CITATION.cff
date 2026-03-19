@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Biolog-Plates-Analysis"
+message: "If you use this workflow, please cite the associated book chapter."
+type: software
+
+authors:
+  - family-names: "Montero-Calasanz"
+    given-names: "Maria del Carmen"
+    affiliation: "IFAPA Las Torres, Junta de Andalucía"
+
+preferred-citation:
+  type: chapter
+  authors:
+    - family-names: "Montero-Calasanz"
+      given-names: "Maria del Carmen"
+  title: "Leveraging Biolog Technology to Explore Phenotype–Genotype Relationships in Microbial Isolates and Communities"
+  editors:
+    - family-names: "Garcia-Fraile"
+      given-names: "Paula"
+    - family-names: "Rahman"
+      given-names: "Muhammad Khashi U"
+    - family-names: "Montero-Calasanz"
+      given-names: "Maria del Carmen"
+  book-title: "Beneficial Plant–Microbe Interactions: Methods and Protocols"
+  series: "Methods in Molecular Biology"
+  publisher: "Springer Nature"
+  year: "TBD"
+  doi: "TBD"
